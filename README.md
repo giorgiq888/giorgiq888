@@ -13,17 +13,17 @@
 
 <b><h3>What I'm currently learning</h3></b>
 <ul>
-<li><p>🔐 Cybersecurity fundamentals</p></li>
+<li><p> Cybersecurity fundamentals</p></li>
 
-<li><p>🌐 Networking and network security</p></li>
+<li><p> Networking and network security</p></li>
 
-<li><p>🐧 Linux and command-line tools</p></li>
+<li><p> Linux and command-line tools</p></li>
 
-<li><p>🪟 Windows Server and Active Directory</p></li>
+<li><p>Windows Server and Active Directory</p></li>
 
-<li><p>🖥️ Virtualization and homelab projects</p></li>
+<li><p>Virtualization and homelab projects</p></li>
 
-<li><p>🐍 Python fundamentals</p></li>
+<li><p>Python fundamentals</p></li>
 </ul>
 
 <b><h3>My projects</h3></b>
