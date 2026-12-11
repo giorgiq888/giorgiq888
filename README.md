@@ -31,6 +31,7 @@
 <li><p>🖥️ My First Virtual Homelab</p></li>
 
 <li><p>🏢 Setting Up Windows Server 2022</p></li>
+<li><p>📄 Security Audit</p></li>
 
 </ul>
 
